@@ -18,5 +18,19 @@ class StudentController extends Controller
             'data' => $student,
         ]);
     }
-}
+
+     public function createStudent(Request $request){
+
+        $student = Student::create($request->all());
+
+        return response()->json([
+            'status' => 'success',
+            'message' => 'student_created',
+            'data' => $student,
+        ]);
+    }
+    
+
+    }
+
 
