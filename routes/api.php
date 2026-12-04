@@ -1,10 +1,5 @@
 <?php
-
+use App\Http\Controllers\StudentController;
 use Illuminate\Support\Facades\Route;
 
-Route::get('/message', function () {
-    return response()->json([
-        'status' => 'success',
-        'message' => 'Hello from Laravel API!'
-    ]);
-});
+Route::get('/students', [StudentController::class, 'viewStudents']);
